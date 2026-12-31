@@ -24,7 +24,7 @@ A cada 3 segundos, o ESP32 publica 10 leituras por MQTT: cinco temperaturas, o v
 
 ## Como usar
 
-1. Instale na Arduino IDE o suporte a ESP32 (versão 2.x) e as bibliotecas HX711, OneWire, DallasTemperature, PID_v2 e PubSubClient.
+1. Instale na Arduino IDE o suporte a ESP32 (versão 1.0.6) e as bibliotecas HX711, OneWire, DallasTemperature, PID_v2 e PubSubClient.
 2. Copie `cstr_esp32/config.example.h` para `cstr_esp32/config.h` e preencha o Wi-Fi, a conta de IoT e o endereço MAC do segundo ESP32.
 3. Abra `cstr_esp32/cstr_esp32.ino` e grave na placa.
 
